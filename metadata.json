@@ -1,0 +1,8 @@
+{
+  "name": "MedCore - Advanced Hospital Management System",
+  "description": "A comprehensive medical platform featuring AI-driven diagnostics, patient record management, and appointment scheduling.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
